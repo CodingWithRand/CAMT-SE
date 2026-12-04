@@ -9,7 +9,7 @@
 	url = https://github.com/CodingWithRand/DEVOP-Lab-2.2.git
 [submodule "Lab2.3"]
 	path = Lab2.3
-	url = https://github.com/pikul-cmu/234-Basic-DevOps-2026-lab2/
+	url = https://github.com/pikul-cmu/234-Basic-DevOps-2026-lab2.git
 [submodule "Lab3.1"]
 	path = Lab3.1
 	url = https://github.com/CodingWithRand/DEVOP-Lab-3.1.git
