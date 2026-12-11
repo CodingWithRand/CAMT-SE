@@ -16,3 +16,9 @@
 [submodule "Lab2.3"]
     path = Lab2.3
 	url = https://github.com/pikul-cmu/234-Basic-DevOps-2026-lab2.git
+[submodule "Lab4.1"]
+	path = Lab4.1
+	url = https://github.com/CodingWithRand/YouTube-Converter.git
+[submodule "Lab4.3"]
+	path = Lab4.3
+	url = https://github.com/CodingWithRand/DEVOP-Lab-4.3
